@@ -66,4 +66,4 @@ pip install -r requirements.txt
 ---
 
 ## Дальнейшие шаги
-- Изучите примеры работы с тензорами в папке `tensors_basics/` и других файлах урока. 
+- Изучите примеры работы с тензорами в папке `tensors_basics/` и других файлах урока. # lesson1-introduction
